@@ -1,0 +1,38 @@
+﻿Reference,Quantity,Schematic value,KiCad footprint,Function / verification note
+10uH_Inductor1,1,L,Inductor_THT:L_Axial_L5.3mm_D2.2mm_P7.62mm_Horizontal_Vishay_IM-1,"5 V rail series filtering before SW1; value stated by reference, verify rating"
+C1,1,470uF_Cap,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,"Bulk rail smoothing, electrolytic"
+C2,1,10uF_Cap,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,"Rail smoothing, electrolytic"
+C3,1,100nF_Ceremic_Cap,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm,"Rail bypass, ceramic"
+C4,1,4.7nF_Ceremic_Cap,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm,"ADC0 low-pass cap, ceramic"
+C5,1,100nF_Ceremic_Cap,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm,"VCC/AVCC decoupling, ceramic"
+C6,1,100nF_Ceremic_Cap,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm,"AREF decoupling, ceramic"
+C7,1,4.7nF_Ceremic_Cap,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm,"ADC1 low-pass cap, ceramic"
+C8,1,100uF_Cap,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,"Bias network smoothing, electrolytic"
+C9,1,100nF_Ceremic_Cap,Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm,"Bias network bypass, ceramic"
+C10,1,22pF_Ceremic_Cap,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm,"Crystal load capacitor, ceramic"
+C11,1,22pF_Ceremic_Cap,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm,"Crystal load capacitor, ceramic"
+D1,1,D,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,Lower ADC0 clamp; verify actual diode type
+D2,1,D,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,Upper ADC0 clamp; verify actual diode type
+D3,1,LED,LED_THT:LED_D5.0mm,Status red LED
+J1,1,ZMPT101B Voltage Transformer,Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical,"Voltage module low-voltage header, verify module order"
+J2,1,HLK AC-DC Converter,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",HLK AC primary connection; qualified mains review required
+J3,1,SCT013 Current Sesnor,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",CT secondary connector; keep burden reliably connected
+J4,1,LCD I2C Header,Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Horizontal,I2C LCD header
+J5,1,Conn_02x05_Odd_Even,Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical,2x5 ISP header
+PS1,1,HLK-PM01,Converter_ACDC:Converter_ACDC_Hi-Link_HLK-PMxx,HLK-PM01 mains-to-5 V converter; qualified review
+R1,1,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,ADC0 10 kΩ series resistance
+R2,1,220ohm,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,"CT burden, nominal 220 Ω, reported 214 Ω; verify rated dissipation/CT saturation"
+R3,1,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,ADC1 10 kΩ series resistance
+R4,1,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,Bias divider to GND
+R5,1,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,Bias divider to +5 V
+R6,1,1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,LED current limiting
+R7,1,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,MCU hardware RESET pull-up
+SW1,1,SW_SPST,Button_Switch_THT:SW_DIP_SPSTx01_Slide_6.7x4.1mm_W7.62mm_P2.54mm_LowProfile,"5 V slide switch, not a mains disconnect"
+SW2,1,SW_Push_Recalculate,Button_Switch_THT:SW_PUSH_6mm,Energy reset button (PD5)
+SW3,1,SW_Push_Menu,Button_Switch_THT:SW_PUSH_6mm,Menu button (PD2)
+U1,1,ATmega328P-P,Package_DIP:DIP-28_W7.62mm,ATmega328P 28-pin DIP; DIP socket recommended
+Y1,1,Crystal,Crystal:Crystal_HC49-4H_Vertical,"Crystal; reported 16 MHz, confirm actual marking"
+External CT,1,SCT-013-000 (reported),External,"100 A:50 mA assumed, confirm model and installation"
+External voltage sensor,1,ZMPT101B module,External,Confirm actual module rating and connector order
+External LCD,1,16x2 HD44780 + I2C backpack,External,7-bit 0x27 assumed; verify address and pin order
+External mains protection / enclosure,TBD,Engineering-rated parts,External,Specify and validate with competent professional; not a verified BOM for mains use
